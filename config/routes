@@ -1,0 +1,7 @@
+/ HomeR GET
+/api/events EventsR GET POST
+/api/events/#EventId EventR GET PUT DELETE
+/api/registrations RegistrationsR GET POST
+/api/registrations/#RegistrationId RegistrationR GET DELETE
+/api/auth/register RegisterR POST
+/api/auth/login LoginR POST
